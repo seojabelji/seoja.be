@@ -40,14 +40,11 @@ body {
 }
 
 .navigator {
+    color: white;
     padding: 8px;
     text-align: center;
     background-color: #6e99c9;
     border-top: 1px solid black;
-}
-
-.navigator {
-    color: white;
 }
 
 .navigator a {
@@ -57,9 +54,10 @@ body {
 }
 
 .navigator a:hover {
-    color: white;
     text-shadow: 0 0 5px white;
 }
+
+/* end header */
 
 .box {
     border: 1px solid black;
@@ -69,7 +67,9 @@ body {
 }
 
 .box-title {
+    border-bottom: 1px solid black;
     padding-left: 10px;
+    padding-right: 10px;
     background-color: #353535;
 }
 
@@ -82,6 +82,7 @@ body {
 .box-content {
     padding-left: 10px;
     padding-right: 10px;
+    background-color: white;
 }
 
 .box-content img {
@@ -90,12 +91,39 @@ body {
 }
 
 .box-content p {
+    color: black;
+    font-weight: normal;
     margin-top: 10px;
     margin-bottom: 10px;
 }
 
 .box-content code {
     font-family: Lucida Console, Monaco, monospace;
+}
+
+.box-footer {
+    border-top: 1px solid black;
+    padding-left: 10px;
+    padding-right: 10px;
+    background-color: white;
+}
+
+.box-footer p {
+    color: grey;
+    font-size: 12px;
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+.button {
+    border: 1px solid #353535;
+    border-radius: 0;
+    background-color: #ebebeb;
+    color: #353535;
+}
+
+.button:hover {
+    background-color: #d7d7d7;
 }
 
 @media (max-width: 600px) {

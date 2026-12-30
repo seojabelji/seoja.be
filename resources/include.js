@@ -16,7 +16,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
     headerRequest.onreadystatechange = function () {
         if (headerRequest.readyState === 4 && headerRequest.status === 200) {
-            document.getElementById("header").innerHTML = headerRequest.responseText;
+            document.getElementById("header").innerHTML = headerRequest.responseText
         }
     }
     headerRequest.send()
@@ -25,13 +25,17 @@ document.addEventListener("DOMContentLoaded", function () {
 
     // noinspection ES6ConvertVarToLetConst
     var backButton = document.getElementById("back")
-    backButton.addEventListener("click", function () {
-        window.history.back()
-    })
+    if (backButton) {
+        backButton.addEventListener("click", function () {
+            window.history.back()
+        })
+    }
 
     // noinspection ES6ConvertVarToLetConst
     var homeButton = document.getElementById("home")
-    homeButton.addEventListener("click", function () {
-        window.location.href = "https://seoja.be/lji/home.html"
-    })
+    if (homeButton) {
+        homeButton.addEventListener("click", function () {
+            window.location.href = "https://seoja.be/lji/home.html"
+        })
+    }
 })
